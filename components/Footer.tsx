@@ -35,9 +35,9 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <Logo size={40} withText light />
             <p className="mt-5 text-gray-400 text-sm leading-relaxed max-w-xs">
-              Saivira LLC is a Grand Rapids–based IT consulting firm delivering
-              expert staffing, software development, data engineering, and
-              technology solutions across the United States.
+              Saivira Technologies is a Grand Rapids–based IT consulting firm
+              delivering expert staffing, software development, data engineering,
+              and technology solutions across the United States.
             </p>
             {/* Social icons */}
             <div className="mt-6 flex gap-3">
@@ -89,7 +89,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="border-t border-gray-800 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-500">
-          <span>© {new Date().getFullYear()} Saivira LLC. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Saivira Technologies. All rights reserved.</span>
           <div className="flex gap-5">
             <a href="#" className="hover:text-gray-300 transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-gray-300 transition-colors">Terms of Service</a>

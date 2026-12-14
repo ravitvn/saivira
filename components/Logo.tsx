@@ -75,7 +75,7 @@ export default function Logo({ size = 40, withText = true, light = false }: Logo
               light ? "text-indigo-200" : "text-indigo-500"
             }`}
           >
-            LLC
+            Technologies
           </span>
         </div>
       )}
