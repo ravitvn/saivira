@@ -51,6 +51,8 @@ function LetterheadBody() {
           padding: "0",
           position: "relative",
           overflow: "hidden",
+          WebkitPrintColorAdjust: "exact",
+          printColorAdjust: "exact",
         }}
       >
         {/* Circuit background texture */}

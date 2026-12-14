@@ -23,6 +23,8 @@ function CardFront() {
         padding: "18px 20px 14px",
         boxSizing: "border-box",
         boxShadow: "0 4px 24px rgba(0,0,0,0.18)",
+        WebkitPrintColorAdjust: "exact",
+        printColorAdjust: "exact",
       }}
     >
       {/* Background circuit pattern */}

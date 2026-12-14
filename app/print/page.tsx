@@ -22,7 +22,7 @@ export default function PrintPage() {
           </button>
         </div>
         <p className="mt-3 text-xs text-gray-400">
-          Tip: Disable browser headers/footers and set margins to &ldquo;None&rdquo; for a clean export.
+          Tip: In the print dialog → More settings → enable <strong>&ldquo;Background graphics&rdquo;</strong> to keep colors. Set margins to <strong>None</strong> and disable headers/footers.
         </p>
       </div>
 
